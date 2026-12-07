@@ -6,8 +6,6 @@ Campaign Hub is a local-first D&D 5e campaign console for Android. It brings cha
 
 This repository is the public distribution point for the **no-books** build only. It intentionally contains no source code, rulebook PDFs/EPUBs, extracted book text, or full-library APK. The full bundled-library APK remains private.
 
-The no-books APK ships without a bundled library index. Characters, dice, encounters, the journal and local generators work immediately. To use search, the bestiary or book-driven character creation, import a `.hubpack` through **Library → Data & devices → Import book pack**.
-
 ## Download
 
 - [CampaignHub-NoBooks.apk](https://github.com/lniffen79/campaign-hub-downloads/releases/latest/download/CampaignHub-NoBooks.apk)
@@ -15,6 +13,31 @@ The no-books APK ships without a bundled library index. Characters, dice, encoun
 - [Latest release page](https://github.com/lniffen79/campaign-hub-downloads/releases/latest)
 
 **SHA-256:** `63015453a897e88fc7440b5d2d09b01a5e5767e34aa8fba05916f8c2cb6582c1`
+
+## Features
+
+| Tool | What it does |
+| --- | --- |
+| **Characters** | Multiple 5e character sheets with derived modifiers, saves, 18 skills with proficiency/expertise, passive Perception, spell save DC and attack, HP with temp HP, hit dice, spell slots, spells, inventory weight and encumbrance, currency and notes. Click an ability or skill to roll it; export or import sheets as JSON. |
+| **Dice** | d4–d100, dice count and modifiers, advantage/disadvantage, expressions like `2d6+3` and `4d6kh3`, critical/fumble highlighting, and a persistent scrollable roll history. |
+| **Library** | Full-text search across an imported book pack with book and page/section citations, highlighted snippets, and a page reader. Android cannot add or reindex the original PDFs/EPUBs; import a `.hubpack` instead. |
+| **Encounter** | Initiative order, current turn and round counter, HP with damage/heal and temp HP, AC, condition chips, “Add party” from saved characters, and roll initiative for the table. With a pack, search monsters and pull in their stat blocks. |
+| **Create from books** | A wizard that builds a complete character from an imported pack: race, subrace, class, subclass, background, feat, skills, equipment, ability scores, saves and class features. Options can be filtered by source book and cite their page. |
+| **DM Toolkit** | Local generators for worlds, five-room dungeons, NPCs, encounters, shops and quick fixes via `!world`, `!dungeon`, `!npc`, `!encounter`, `!shop` and `!quick`. Results can search the imported books. |
+| **World Builder** | Region generator with geography, climate, government, three factions and political tension; settlement generator with population, prosperity, locations, tavern and shop hooks; five state-linked rumors; and a lore note-keeper saved on the device. |
+| **Journal** | Autosaved campaign story plus a notes and clues scratchpad for NPCs, secrets and loose ends, with live word counts. |
+| **Dungeon Builder** | Five-room dungeons with sight/sound/smell read-aloud text, a secret with a Perception/Investigation DC, an interactive object and trap mechanics per room. With a pack, wandering monsters are budgeted by party level from the imported bestiary. |
+| **Campaign data** | Back up characters, journal, encounters and other campaign data to one JSON file, then restore it on the same or another device. Book packs and campaign backups are separate. |
+
+Everything runs on the device — no account, no cloud connection and no Node server on Android.
+
+### No-books quick reference
+
+| Works immediately | Needs an imported `.hubpack` |
+| --- | --- |
+| Character sheets, dice, initiative and HP tracking, journal, world/dungeon generators, and campaign backup | Full-text library search, bestiary search, book citations, and Create from books |
+
+To enable the pack-dependent tools, build a `.hubpack` in the desktop app, copy it to the phone, and import it through **Library → Data & devices → Import book pack**. The pack contains text and metadata, not the original PDF/EPUB files.
 
 ## Install
 
