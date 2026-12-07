@@ -4,7 +4,7 @@
 
 Campaign Hub is a local-first D&D 5e campaign console for Android. It brings character sheets, a dice roller, an initiative tracker, a journal, encounter tools and local generators together in one offline app. No account or cloud connection is required.
 
-This repository is the public distribution point for the **no-books** build only. It intentionally contains no source code, rulebook PDFs/EPUBs, extracted book text, or full-library APK. The full bundled-library APK remains private.
+This repository is the public distribution point for the **no-books** build only. It intentionally contains no source code, rulebook PDFs/EPUBs, extracted book text, full-library APK, or `.hubpack`. The full bundled-library APK remains private.
 
 ## Download
 
@@ -13,6 +13,8 @@ This repository is the public distribution point for the **no-books** build only
 - [Latest release page](https://github.com/lniffen79/campaign-hub-downloads/releases/latest)
 
 **SHA-256:** `63015453a897e88fc7440b5d2d09b01a5e5767e34aa8fba05916f8c2cb6582c1`
+
+The APK does not include a book pack. Pack-dependent features are optional; see [Book packs](#book-packs).
 
 ## Features
 
@@ -37,7 +39,9 @@ Everything runs on the device — no account, no cloud connection and no Node se
 | --- | --- |
 | Character sheets, dice, initiative and HP tracking, journal, world/dungeon generators, and campaign backup | Full-text library search, bestiary search, book citations, and Create from books |
 
-To enable the pack-dependent tools, build a `.hubpack` in the desktop app, copy it to the phone, and import it through **Library → Data & devices → Import book pack**. The pack contains text and metadata, not the original PDF/EPUB files.
+### Book packs
+
+No `.hubpack` is distributed in this public repository. Pack-dependent tools need a pack built from books you own using the private desktop app (not distributed here), or a pack supplied by someone who already has access. Copy the `.hubpack` to the phone and import it through **Library → Data & devices → Import book pack**. The pack contains extracted text and metadata, not the original PDF/EPUB files. Without a pack, character sheets, dice, initiative/HP tracking, the journal, local generators and campaign backup still work.
 
 ## Install
 
