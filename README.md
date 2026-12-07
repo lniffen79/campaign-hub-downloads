@@ -31,6 +31,26 @@ The APK does not include a book pack. Pack-dependent features are optional; see 
 | **Dungeon Builder** | Five-room dungeons with sight/sound/smell read-aloud text, a secret with a Perception/Investigation DC, an interactive object and trap mechanics where present. With an imported pack, wandering monsters are budgeted by party level from the imported bestiary. |
 | **Campaign data** | Back up characters, journal, encounters and other campaign data to one JSON file, then restore it on the same or another device. Book packs and campaign backups are separate. |
 
+### Screenshots
+
+Sample data from the no-books build. No book text, private library, or real campaign data is shown.
+
+**Characters** — sheets with derived 5e math, click-to-roll abilities and skills, HP, spells and inventory.
+
+[![Campaign Hub character sheet](screenshots/characters.png)](screenshots/characters.png)
+
+**Dice** — every die, modifiers, advantage/disadvantage, expressions and persistent roll history.
+
+[![Campaign Hub dice roller](screenshots/dice.png)](screenshots/dice.png)
+
+**Encounter** — initiative order, rounds, HP, AC, conditions and party members.
+
+[![Campaign Hub encounter tracker](screenshots/encounter.png)](screenshots/encounter.png)
+
+**Dungeon Builder** — five-room dungeons with read-aloud details, secrets, traps, objects and rewards.
+
+[![Campaign Hub Dungeon Builder](screenshots/dungeon.png)](screenshots/dungeon.png)
+
 Everything runs on the device — no account, no cloud connection and no Node server on Android.
 
 ### No-books quick reference
