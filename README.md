@@ -14,7 +14,7 @@ The app was called **Campaign Hub** before December 2026. It is now **TTRPG Gami
 - [SHA-256 checksum](https://github.com/lniffen79/campaign-hub-downloads/releases/latest/download/SHA256SUMS)
 - [Latest release page](https://github.com/lniffen79/campaign-hub-downloads/releases/latest)
 
-**SHA-256:** `0dcb0f3a129b1d24d2ce1fb2532be7ad0b7af732a5672718f93bca1368a1f73f`
+**SHA-256:** `a712e35b8f558953ef41fd62b8b6a180d1a5fa738b50484f2b0ceb07ad0d2a72`
 
 `CampaignHub-NoBooks.apk` in the same release is the identical file under the old name, kept so existing links keep working.
 
@@ -75,7 +75,15 @@ Everything runs on the device — no account, no cloud connection and no Node se
 
 No `.hubpack` is distributed in this public repository. Pack-dependent tools need a pack built from books you own using the private desktop app (not distributed here), or a pack supplied by someone who already has access. Copy the `.hubpack` to the phone and import it through **Library → Data & devices → Import book pack**. The pack contains extracted text and metadata, not the original PDF/EPUB files. Without a pack, character sheets, dice, initiative/HP tracking, the journal, local generators and campaign backup still work.
 
-The app's own rules tables and baseline character options are included under a Creative Commons licensed rules reference. No third-party trademarks or product-identity names are used in the app.
+## Credits and licences
+
+The built-in baseline character options, rules tables and monster list include material from the System Reference Document 5.1. The licence requires this statement, and the app shows the same notice under **Library → Data & devices → Credits & licences**:
+
+> This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at [dnd.wizards.com/resources/systems-reference-document](https://dnd.wizards.com/resources/systems-reference-document). The SRD 5.1 is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/legalcode) available at creativecommons.org/licenses/by/4.0/legalcode.
+
+**Changes made:** that material is condensed and reformatted — options are restructured into the character creator’s tables, and monster stat blocks are simplified and derived from challenge rating rather than reproduced. Everything else in this app is original to this project, and no third-party book text is bundled.
+
+The app is compatible with fifth edition rules, and no third-party product-identity names are used in its game content.
 
 ## Install
 
