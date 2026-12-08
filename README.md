@@ -10,11 +10,11 @@ The app was called **Campaign Hub** before December 2026. It is now **TTRPG Gami
 
 ## Download
 
-- [TTRPG-Gaming-Hub.apk](https://github.com/lniffen79/campaign-hub-downloads/releases/latest/download/TTRPG-Gaming-Hub.apk)
-- [SHA-256 checksum](https://github.com/lniffen79/campaign-hub-downloads/releases/latest/download/SHA256SUMS)
-- [Latest release page](https://github.com/lniffen79/campaign-hub-downloads/releases/latest)
+- [TTRPG-Gaming-Hub.apk](https://github.com/lniffen79/ttrpg-gaming-hub/releases/latest/download/TTRPG-Gaming-Hub.apk)
+- [SHA-256 checksum](https://github.com/lniffen79/ttrpg-gaming-hub/releases/latest/download/SHA256SUMS)
+- [Latest release page](https://github.com/lniffen79/ttrpg-gaming-hub/releases/latest)
 
-**SHA-256:** `a712e35b8f558953ef41fd62b8b6a180d1a5fa738b50484f2b0ceb07ad0d2a72`
+**SHA-256:** `d7257d91eadb0375e05f50a36ae7020c663bda01276472a98412eb70fb0c491a`
 
 `CampaignHub-NoBooks.apk` in the same release is the identical file under the old name, kept so existing links keep working.
 
@@ -37,7 +37,7 @@ The rename also changed the Android package, so this build installs **beside** a
 | **Library** | **Requires a pack.** Full-text search across an imported book pack with book and page/section citations, highlighted snippets, and a page reader. Android cannot add or reindex the original PDFs/EPUBs; import a `.hubpack` instead. |
 | **Encounter** | Initiative order, current turn and round counter, HP with damage/heal and temp HP, AC, condition chips, “Add party” from saved characters, and roll initiative for the table. With an imported pack, search monsters and pull in their stat blocks. |
 | **Create from books** | **Requires a pack.** A wizard that builds a playable starting sheet from an imported pack: race, subrace, class, subclass, background, feat, skills, starting equipment, ability scores, saves and class features. Spell selection and slot totals are completed on the character sheet. Options can be filtered by source book; parsed options cite their page. |
-| **DM Toolkit** | Local generators for worlds, five-room dungeons, NPCs, encounters, shops and quick fixes via `!world`, `!dungeon`, `!npc`, `!encounter`, `!shop` and `!quick`. Results can search an imported pack. |
+| **GM Toolkit** | Local generators for worlds, five-room dungeons, NPCs, encounters, shops and quick fixes via `!world`, `!dungeon`, `!npc`, `!encounter`, `!shop` and `!quick`. Results can search an imported pack. |
 | **World Builder** | Region generator with geography, climate, government, three factions and political tension; settlement generator with population, prosperity, locations, tavern and shop hooks; five state-linked rumors; and a lore note-keeper saved on the device. |
 | **Journal** | Autosaved campaign story plus a notes and clues scratchpad for NPCs, secrets and loose ends, with live word counts. |
 | **Dungeon Builder** | Five-room dungeons with sight/sound/smell read-aloud text, a secret with a Perception/Investigation DC, an interactive object and trap mechanics where present. With an imported pack, wandering monsters are budgeted by party level from the imported bestiary. |
