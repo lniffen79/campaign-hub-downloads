@@ -79,7 +79,7 @@ No `.hubpack` is distributed in this public repository. Pack-dependent tools nee
 
 ### App licence
 
-The app is **free to download and use**, paid games included, but not free to reuse: its code, interface and written content are all rights reserved, and redistributing the app or a modified build needs written permission. The SRD 5.1 material below stays under CC BY 4.0 and those rights are not limited by this notice.
+The app is **free to download and use**, paid games included, and you can hand an unmodified copy to people you know with the licence text alongside it. Its code, interface and written content are all rights reserved: public distribution (app stores, file hosts, mirrors), passing on modified builds, or bundling the app into a product you sell need written permission. The SRD 5.1 material below stays under CC BY 4.0 and those rights are not limited by this notice.
 
 The built-in baseline character options, rules tables and monster list include material from the System Reference Document 5.1. The licence requires this statement, and the app shows the same notice under **Library → Data & devices → Credits & licences**:
 
