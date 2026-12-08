@@ -1,26 +1,38 @@
-# Campaign Hub Android downloads
+# TTRPG Gaming Hub — Android downloads
 
 ## About
 
-Campaign Hub is a local-first D&D 5e campaign console for Android. It brings character sheets, a dice roller, an initiative tracker, a journal, encounter tools and local generators together in one offline app. No account or cloud connection is required.
+TTRPG Gaming Hub is a local-first, 5e-compatible tabletop RPG console for Android. It brings character sheets, a dice roller, an initiative tracker, a journal, encounter tools and local generators together in one offline app. No account or cloud connection is required.
 
 This repository is the public distribution point for the **no-books** build only. It intentionally contains no source code, rulebook PDFs/EPUBs, extracted book text, full-library APK, or `.hubpack`. The full bundled-library APK remains private.
 
+The app was called **Campaign Hub** before December 2026. It is now **TTRPG Gaming Hub**, with the Android package `com.ttrpggaminghub` — see [Upgrading from Campaign Hub](#upgrading-from-campaign-hub).
+
 ## Download
 
-- [CampaignHub-NoBooks.apk](https://github.com/lniffen79/campaign-hub-downloads/releases/latest/download/CampaignHub-NoBooks.apk)
+- [TTRPG-Gaming-Hub.apk](https://github.com/lniffen79/campaign-hub-downloads/releases/latest/download/TTRPG-Gaming-Hub.apk)
 - [SHA-256 checksum](https://github.com/lniffen79/campaign-hub-downloads/releases/latest/download/SHA256SUMS)
 - [Latest release page](https://github.com/lniffen79/campaign-hub-downloads/releases/latest)
 
-**SHA-256:** `63015453a897e88fc7440b5d2d09b01a5e5767e34aa8fba05916f8c2cb6582c1`
+**SHA-256:** `0dcb0f3a129b1d24d2ce1fb2532be7ad0b7af732a5672718f93bca1368a1f73f`
+
+`CampaignHub-NoBooks.apk` in the same release is the identical file under the old name, kept so existing links keep working.
 
 The APK does not include a book pack. Pack-dependent features are optional; see [Book packs](#book-packs).
+
+## Upgrading from Campaign Hub
+
+The rename also changed the Android package, so this build installs **beside** an older Campaign Hub install rather than replacing it, and it does not read the old app's data.
+
+1. In the old app, open **Library → Data & devices → Back up campaign** and save the JSON file.
+2. Uninstall the old Campaign Hub app.
+3. Install TTRPG Gaming Hub, then open **Library → Data & devices → Restore campaign** and pick that file.
 
 ## Features
 
 | Feature | What it does |
 | --- | --- |
-| **Characters** | Multiple 5e character sheets with derived modifiers, saves, 18 skills with proficiency/expertise, passive Perception, spell save DC and attack, HP with temp HP, hit dice, spell slots, spells, inventory weight and encumbrance, currency and notes. Click an ability or skill to roll it; export or import sheets as JSON. |
+| **Characters** | Multiple character sheets with derived modifiers, saves, 18 skills with proficiency/expertise, passive Perception, spell save DC and attack, HP with temp HP, hit dice, spell slots, spells, inventory weight and encumbrance, currency and notes. Click an ability or skill to roll it; export or import sheets as JSON. |
 | **Dice** | d4–d100, dice count and modifiers, advantage/disadvantage, expressions like `2d6+3` and `4d6kh3`, critical/fumble highlighting, and a persistent roll history. |
 | **Library** | **Requires a pack.** Full-text search across an imported book pack with book and page/section citations, highlighted snippets, and a page reader. Android cannot add or reindex the original PDFs/EPUBs; import a `.hubpack` instead. |
 | **Encounter** | Initiative order, current turn and round counter, HP with damage/heal and temp HP, AC, condition chips, “Add party” from saved characters, and roll initiative for the table. With an imported pack, search monsters and pull in their stat blocks. |
@@ -35,23 +47,23 @@ The APK does not include a book pack. Pack-dependent features are optional; see 
 
 Sample data from the no-books build. No book text, private library, or real campaign data is shown.
 
-**Characters** — sheets with derived 5e math, click-to-roll abilities and skills, HP, spells and inventory.
+**Characters** — sheets with derived math, click-to-roll abilities and skills, HP, spells and inventory.
 
-[![Campaign Hub character sheet](screenshots/characters.png)](screenshots/characters.png)
+[![TTRPG Gaming Hub character sheet](screenshots/characters.png)](screenshots/characters.png)
 
 **Dice** — every die, modifiers, advantage/disadvantage, expressions and persistent roll history.
 
-[![Campaign Hub dice roller](screenshots/dice.png)](screenshots/dice.png)
+[![TTRPG Gaming Hub dice roller](screenshots/dice.png)](screenshots/dice.png)
 
 **Encounter** — initiative order, rounds, HP, AC, conditions and party members.
 
-[![Campaign Hub encounter tracker](screenshots/encounter.png)](screenshots/encounter.png)
+[![TTRPG Gaming Hub encounter tracker](screenshots/encounter.png)](screenshots/encounter.png)
 
 **Dungeon Builder** — five-room dungeons with read-aloud details, secrets, traps, objects and rewards.
 
-[![Campaign Hub Dungeon Builder](screenshots/dungeon.png)](screenshots/dungeon.png)
+[![TTRPG Gaming Hub Dungeon Builder](screenshots/dungeon.png)](screenshots/dungeon.png)
 
-Everything runs on the device — no account, no cloud connection and no Node server on Android.
+Everything runs on the device — no account, no cloud connection and no Node server on Android. The app requests no Android permissions at all, including no internet access.
 
 ### No-books quick reference
 
@@ -63,6 +75,10 @@ Everything runs on the device — no account, no cloud connection and no Node se
 
 No `.hubpack` is distributed in this public repository. Pack-dependent tools need a pack built from books you own using the private desktop app (not distributed here), or a pack supplied by someone who already has access. Copy the `.hubpack` to the phone and import it through **Library → Data & devices → Import book pack**. The pack contains extracted text and metadata, not the original PDF/EPUB files. Without a pack, character sheets, dice, initiative/HP tracking, the journal, local generators and campaign backup still work.
 
+The app's own rules tables and baseline character options are included under a Creative Commons licensed rules reference. No third-party trademarks or product-identity names are used in the app.
+
 ## Install
 
-Enable **Install unknown apps** for your file manager, then open the downloaded APK. It is debug-signed for sideloading, not a Play Store release. Android may warn that the app is from an unknown source.
+Enable **Install unknown apps** for your file manager, then open the downloaded APK. This build is signed with a local sideload key, not an upload key for Google Play, and Android may warn that the app is from an unknown source.
+
+Requires Android 7.0 (API 24) or newer. It is built for Android 16 (API 36).
