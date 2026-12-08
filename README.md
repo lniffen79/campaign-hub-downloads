@@ -14,7 +14,7 @@ The app was called **Campaign Hub** before December 2026. It is now **TTRPG Gami
 - [SHA-256 checksum](https://github.com/lniffen79/ttrpg-gaming-hub/releases/latest/download/SHA256SUMS)
 - [Latest release page](https://github.com/lniffen79/ttrpg-gaming-hub/releases/latest)
 
-**SHA-256:** `d7257d91eadb0375e05f50a36ae7020c663bda01276472a98412eb70fb0c491a`
+**SHA-256:** `3a59b0c1b2b42f6de93c1e41c5b9c41b4b7b12fe498ec1ca99802c4f14598646`
 
 `CampaignHub-NoBooks.apk` in the same release is the identical file under the old name, kept so existing links keep working.
 
